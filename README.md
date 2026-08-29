@@ -1,3 +1,3 @@
 # website
 
-https://github.com/swblindscurtains/website
+https://swblindscurtains.github.io/website/
